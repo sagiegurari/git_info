@@ -1,8 +1,6 @@
 # git_info
 
-[![crates.io](https://img.shields.io/crates/v/git_info.svg)](https://crates.io/crates/git_info) [![CI](https://github.com/sagiegurari/git_info/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sagiegurari/git_info/actions/workflows/ci.yml) [![codecov](https://codecov.io/gh/sagiegurari/git_info/branch/master/graph/badge.svg)](https://codecov.io/gh/sagiegurari/git_info)<br>
-[![license](https://img.shields.io/crates/l/git_info.svg)](https://github.com/sagiegurari/git_info/blob/master/LICENSE) [![Documentation](https://docs.rs/git_info/badge.svg)](https://docs.rs/git_info) [![downloads](https://img.shields.io/crates/d/git_info.svg)](https://crates.io/crates/git_info)<br>
-[![Built with cargo-make](https://sagiegurari.github.io/cargo-make/assets/badges/cargo-make.svg)](https://sagiegurari.github.io/cargo-make)
+[![crates.io](https://img.shields.io/crates/v/git_info.svg)](https://crates.io/crates/git_info) [![CI](https://github.com/sagiegurari/git_info/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sagiegurari/git_info/actions/workflows/ci.yml) [![codecov](https://codecov.io/gh/sagiegurari/git_info/branch/master/graph/badge.svg)](https://codecov.io/gh/sagiegurari/git_info) [![license](https://img.shields.io/crates/l/git_info.svg)](https://github.com/sagiegurari/git_info/blob/master/LICENSE) [![Documentation](https://docs.rs/git_info/badge.svg)](https://docs.rs/git_info) [![downloads](https://img.shields.io/crates/d/git_info.svg)](https://crates.io/crates/git_info) [![Built with cargo-make](https://sagiegurari.github.io/cargo-make/assets/badges/cargo-make.svg)](https://sagiegurari.github.io/cargo-make)
 
 > Extracts git repository information.
 
